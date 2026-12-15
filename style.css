@@ -1,0 +1,172 @@
+/* BASIC PAGE DESIGN */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f4f6fb;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    color: #333;
+}
+
+/* HEADER */
+
+.header {
+    background-color: #6c63ff;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+.header p {
+    margin-bottom: 0;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* ADD TASK FORM */
+
+.add-task-section {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.add-task-section h2 {
+    margin-top: 0;
+}
+
+.task-form {
+    display: flex;
+    gap: 12px;
+}
+
+.task-form input,
+.task-form select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    flex: 1;
+}
+
+.task-form button {
+    background-color: #6c63ff;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* THREE BOARD COLUMNS */
+
+.kanban-board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.column {
+    background-color: #e9ecf5;
+    padding: 18px;
+    border-radius: 10px;
+    min-height: 350px;
+}
+
+/* COLUMN HEADINGS */
+
+.column-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.column-header h2 {
+    font-size: 20px;
+}
+
+.column-header span {
+    background-color: white;
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+
+/* TASK CARDS */
+
+.task-card {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+}
+
+.task-card h3 {
+    font-size: 16px;
+    margin-top: 0;
+}
+
+.task-card p {
+    color: gray;
+    font-size: 13px;
+}
+
+/* PRIORITY LABELS */
+
+.priority {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.priority-low {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.priority-medium {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.priority-high {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+/* FOOTER */
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    color: gray;
+}
+
+/* MOBILE SCREEN */
+
+@media (max-width: 700px) {
+    .kanban-board {
+        grid-template-columns: 1fr;
+    }
+
+    .task-form {
+        flex-direction: column;
+    }
+}

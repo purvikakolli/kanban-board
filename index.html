@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Kanban Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>My Kanban Board</h1>
+        <p>Organize your work, one task at a time.</p>
+    </header>
+
+    <main class="container">
+
+        <section class="add-task-section">
+            <h2>Add a New Task</h2>
+
+            <form class="task-form">
+                <input type="text" placeholder="Enter your task name">
+
+                <select>
+                    <option>Low Priority</option>
+                    <option>Medium Priority</option>
+                    <option>High Priority</option>
+                </select>
+
+                <button type="button">Add Task</button>
+            </form>
+        </section>
+
+        <section class="kanban-board">
+
+            <!-- TO DO -->
+            <div class="column">
+
+                <div class="column-header">
+                    <h2>To Do</h2>
+                    <span>2</span>
+                </div>
+
+                <article class="task-card">
+                    <h3>Learn HTML Basics</h3>
+                    <span class="priority priority-low">Low</span>
+                    <p>Due: Dec 18, 2026</p>
+                </article>
+
+                <article class="task-card">
+                    <h3>Create Website Design</h3>
+                    <span class="priority priority-high">High</span>
+                    <p>Due: Dec 20, 2026</p>
+                </article>
+
+            </div>
+
+            <!-- IN PROGRESS -->
+            <div class="column">
+
+                <div class="column-header">
+                    <h2>In Progress</h2>
+                    <span>2</span>
+                </div>
+
+                <article class="task-card">
+                    <h3>Practice CSS Styling</h3>
+                    <span class="priority priority-medium">Medium</span>
+                    <p>Due: Dec 22, 2026</p>
+                </article>
+
+                <article class="task-card">
+                    <h3>Build Portfolio Page</h3>
+                    <span class="priority priority-high">High</span>
+                    <p>Due: Dec 24, 2026</p>
+                </article>
+
+            </div>
+
+            <!-- DONE -->
+            <div class="column">
+
+                <div class="column-header">
+                    <h2>Done</h2>
+                    <span>2</span>
+                </div>
+
+                <article class="task-card">
+                    <h3>Install VS Code</h3>
+                    <span class="priority priority-low">Low</span>
+                    <p>Due: Dec 15, 2026</p>
+                </article>
+
+                <article class="task-card">
+                    <h3>Create Project Folder</h3>
+                    <span class="priority priority-medium">Medium</span>
+                    <p>Due: Dec 16, 2026</p>
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>My Kanban Board Project | Built with HTML & CSS</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
